@@ -1,48 +1,48 @@
 {
   "meta": {
     "sourceCount": 6,
-    "generatedAt": "2026-12-01T00:46:14.108Z",
+    "generatedAt": "2026-12-01T12:24:53.751Z",
     "sources": [
       {
         "sourceKey": "rsi",
         "sourceName": "Roberts Space Industries",
         "priority": 100,
-        "fetchedAt": "2026-12-01T00:44:26.542Z",
+        "fetchedAt": "2026-12-01T12:23:29.026Z",
         "skipped": false
       },
       {
         "sourceKey": "starcitizentools",
         "sourceName": "StarCitizen.tools",
         "priority": 90,
-        "fetchedAt": "2026-12-01T00:45:42.952Z",
+        "fetchedAt": "2026-12-01T12:24:37.389Z",
         "skipped": false
       },
       {
         "sourceKey": "uex",
         "sourceName": "UEX",
         "priority": 80,
-        "fetchedAt": "2026-12-01T00:45:42.953Z",
+        "fetchedAt": "2026-12-01T12:24:37.390Z",
         "skipped": true
       },
       {
         "sourceKey": "reddit",
         "sourceName": "Reddit",
         "priority": 30,
-        "fetchedAt": "2026-12-01T00:45:42.954Z",
+        "fetchedAt": "2026-12-01T12:24:37.391Z",
         "skipped": true
       },
       {
         "sourceKey": "erkul",
         "sourceName": "Erkul",
         "priority": 50,
-        "fetchedAt": "2026-12-01T00:45:44.253Z",
+        "fetchedAt": "2026-12-01T12:24:38.000Z",
         "skipped": false
       },
       {
         "sourceKey": "sc-crafter",
         "sourceName": "SC Crafter",
         "priority": 55,
-        "fetchedAt": "2026-12-01T00:46:14.106Z",
+        "fetchedAt": "2026-12-01T12:24:53.750Z",
         "skipped": false
       }
     ],
@@ -1583,7 +1583,7 @@
         {
           "source": "sc-crafter",
           "url": "https://www.sc-crafter.com/?type=Armor",
-          "note": "error: HTTP 522 for https://www.sc-crafter.com/?type=Armor"
+          "note": "error: HTTP 523 for https://www.sc-crafter.com/?type=Armor"
         },
         {
           "source": "sc-crafter",
