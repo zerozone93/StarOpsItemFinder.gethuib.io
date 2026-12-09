@@ -1,48 +1,48 @@
 {
   "meta": {
     "sourceCount": 6,
-    "generatedAt": "2026-12-04T12:20:13.188Z",
+    "generatedAt": "2026-12-09T00:32:56.998Z",
     "sources": [
       {
         "sourceKey": "rsi",
         "sourceName": "Roberts Space Industries",
         "priority": 100,
-        "fetchedAt": "2026-12-04T12:17:24.098Z",
+        "fetchedAt": "2026-12-09T00:30:02.893Z",
         "skipped": false
       },
       {
         "sourceKey": "starcitizentools",
         "sourceName": "StarCitizen.tools",
         "priority": 90,
-        "fetchedAt": "2026-12-04T12:18:34.428Z",
+        "fetchedAt": "2026-12-09T00:31:17.992Z",
         "skipped": false
       },
       {
         "sourceKey": "uex",
         "sourceName": "UEX",
         "priority": 80,
-        "fetchedAt": "2026-12-04T12:18:34.429Z",
+        "fetchedAt": "2026-12-09T00:31:17.993Z",
         "skipped": true
       },
       {
         "sourceKey": "reddit",
         "sourceName": "Reddit",
         "priority": 30,
-        "fetchedAt": "2026-12-04T12:18:34.430Z",
+        "fetchedAt": "2026-12-09T00:31:17.994Z",
         "skipped": true
       },
       {
         "sourceKey": "erkul",
         "sourceName": "Erkul",
         "priority": 50,
-        "fetchedAt": "2026-12-04T12:18:35.278Z",
+        "fetchedAt": "2026-12-09T00:31:19.423Z",
         "skipped": false
       },
       {
         "sourceKey": "sc-crafter",
         "sourceName": "SC Crafter",
         "priority": 55,
-        "fetchedAt": "2026-12-04T12:20:13.187Z",
+        "fetchedAt": "2026-12-09T00:32:56.965Z",
         "skipped": false
       }
     ],
@@ -558,6 +558,15 @@
     {
       "name": "List of Stanton locations",
       "slug": "list-of-stanton-locations",
+      "verificationStatus": "community_verified",
+      "confidenceScore": 0.68,
+      "mergedSources": [
+        "starcitizentools"
+      ]
+    },
+    {
+      "name": "Lost Quad",
+      "slug": "lost-quad",
       "verificationStatus": "community_verified",
       "confidenceScore": 0.68,
       "mergedSources": [

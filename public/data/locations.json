@@ -489,6 +489,15 @@
     ]
   },
   {
+    "name": "Lost Quad",
+    "slug": "lost-quad",
+    "verificationStatus": "community_verified",
+    "confidenceScore": 0.68,
+    "mergedSources": [
+      "starcitizentools"
+    ]
+  },
+  {
     "name": "Mōhio Museum",
     "slug": "m-hio-museum",
     "verificationStatus": "community_verified",
