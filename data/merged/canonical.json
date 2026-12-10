@@ -1,48 +1,48 @@
 {
   "meta": {
     "sourceCount": 6,
-    "generatedAt": "2026-12-09T12:23:09.353Z",
+    "generatedAt": "2026-12-10T00:36:43.577Z",
     "sources": [
       {
         "sourceKey": "rsi",
         "sourceName": "Roberts Space Industries",
         "priority": 100,
-        "fetchedAt": "2026-12-09T12:20:16.772Z",
+        "fetchedAt": "2026-12-10T00:33:46.904Z",
         "skipped": false
       },
       {
         "sourceKey": "starcitizentools",
         "sourceName": "StarCitizen.tools",
         "priority": 90,
-        "fetchedAt": "2026-12-09T12:21:30.099Z",
+        "fetchedAt": "2026-12-10T00:35:05.515Z",
         "skipped": false
       },
       {
         "sourceKey": "uex",
         "sourceName": "UEX",
         "priority": 80,
-        "fetchedAt": "2026-12-09T12:21:30.100Z",
+        "fetchedAt": "2026-12-10T00:35:05.517Z",
         "skipped": true
       },
       {
         "sourceKey": "reddit",
         "sourceName": "Reddit",
         "priority": 30,
-        "fetchedAt": "2026-12-09T12:21:30.101Z",
+        "fetchedAt": "2026-12-10T00:35:05.518Z",
         "skipped": true
       },
       {
         "sourceKey": "erkul",
         "sourceName": "Erkul",
         "priority": 50,
-        "fetchedAt": "2026-12-09T12:21:31.304Z",
+        "fetchedAt": "2026-12-10T00:35:06.214Z",
         "skipped": false
       },
       {
         "sourceKey": "sc-crafter",
         "sourceName": "SC Crafter",
         "priority": 55,
-        "fetchedAt": "2026-12-09T12:23:09.351Z",
+        "fetchedAt": "2026-12-10T00:36:43.575Z",
         "skipped": false
       }
     ],
