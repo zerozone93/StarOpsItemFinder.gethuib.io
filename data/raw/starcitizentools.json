@@ -3,7 +3,7 @@
     "sourceName": "StarCitizen.tools",
     "sourceKey": "starcitizentools",
     "priority": 90,
-    "fetchedAt": "2026-12-28T00:31:11.066Z"
+    "fetchedAt": "2026-12-29T00:32:52.634Z"
   },
   "systems": [],
   "locations": [
@@ -612,7 +612,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -636,7 +635,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
