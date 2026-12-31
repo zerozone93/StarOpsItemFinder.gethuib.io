@@ -3,7 +3,7 @@
     "sourceName": "StarCitizen.tools",
     "sourceKey": "starcitizentools",
     "priority": 90,
-    "fetchedAt": "2026-12-30T12:16:14.492Z"
+    "fetchedAt": "2026-12-31T00:28:07.957Z"
   },
   "systems": [],
   "locations": [
@@ -582,18 +582,18 @@
       "verificationStatus": "community_verified",
       "confidenceScore": 0.82,
       "knownLocations": [
+        "area18",
         "new_babbage",
         "lorville",
+        "baijini_point",
         "port_tressler",
         "grimhex",
         "arc_l1",
-        "arc_l2",
         "cru_l1",
         "hur_l1",
         "hur_l2",
         "mic_l1",
-        "daymar",
-        "microtech"
+        "daymar"
       ],
       "purchaseLocations": [],
       "imageUrl": "https://media.starcitizen.tools/a/a7/Hadanite-chunk-in-space-3.10.jpg?qbjeg",
@@ -611,8 +611,8 @@
         "baijini_point",
         "port_tressler",
         "arc_l1",
-        "arc_l2",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -635,8 +635,8 @@
         "baijini_point",
         "port_tressler",
         "arc_l1",
-        "arc_l2",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -732,7 +732,6 @@
         "cru_l1",
         "hur_l1",
         "hur_l2",
-        "hur_l5",
         "mic_l1",
         "microtech"
       ],
@@ -790,18 +789,9 @@
       "verificationStatus": "community_verified",
       "confidenceScore": 0.82,
       "knownLocations": [
-        "area18",
-        "new_babbage",
-        "lorville",
         "grimhex",
         "arc_l1",
-        "aberdeen",
-        "arial",
-        "daymar",
-        "wala",
-        "lyria",
-        "magda",
-        "microtech"
+        "pyro"
       ],
       "purchaseLocations": [],
       "imageUrl": "https://media.starcitizen.tools/2/2f/Cargo_-_Minerals.png?kctzg",
@@ -839,7 +829,6 @@
         "lorville",
         "grimhex",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "hur_l5",
@@ -905,7 +894,6 @@
         "cru_l1",
         "hur_l1",
         "hur_l2",
-        "hur_l5",
         "mic_l1",
         "microtech"
       ],
@@ -928,7 +916,6 @@
         "cru_l4",
         "hur_l1",
         "hur_l2",
-        "hur_l5",
         "microtech"
       ],
       "purchaseLocations": [],
@@ -947,13 +934,13 @@
         "everus_harbor",
         "cru_l1",
         "hur_l1",
+        "hur_l4",
         "hur_l5",
         "aberdeen",
         "arial",
         "magda",
         "microtech",
-        "pyro",
-        "pyro-5"
+        "pyro"
       ],
       "purchaseLocations": [],
       "imageUrl": "https://media.starcitizen.tools/2/2f/Cargo_-_Metal.png?n7igy",
@@ -970,7 +957,6 @@
         "lorville",
         "hur_l5",
         "mic_l1",
-        "wala",
         "microtech",
         "pyro"
       ],

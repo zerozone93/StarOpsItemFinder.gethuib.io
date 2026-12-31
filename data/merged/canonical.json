@@ -1,48 +1,48 @@
 {
   "meta": {
     "sourceCount": 6,
-    "generatedAt": "2026-12-30T12:17:53.250Z",
+    "generatedAt": "2026-12-31T00:29:46.192Z",
     "sources": [
       {
         "sourceKey": "rsi",
         "sourceName": "Roberts Space Industries",
         "priority": 100,
-        "fetchedAt": "2026-12-30T12:14:56.035Z",
+        "fetchedAt": "2026-12-31T00:26:49.651Z",
         "skipped": false
       },
       {
         "sourceKey": "starcitizentools",
         "sourceName": "StarCitizen.tools",
         "priority": 90,
-        "fetchedAt": "2026-12-30T12:16:14.492Z",
+        "fetchedAt": "2026-12-31T00:28:07.957Z",
         "skipped": false
       },
       {
         "sourceKey": "uex",
         "sourceName": "UEX",
         "priority": 80,
-        "fetchedAt": "2026-12-30T12:16:14.496Z",
+        "fetchedAt": "2026-12-31T00:28:07.962Z",
         "skipped": true
       },
       {
         "sourceKey": "reddit",
         "sourceName": "Reddit",
         "priority": 30,
-        "fetchedAt": "2026-12-30T12:16:14.497Z",
+        "fetchedAt": "2026-12-31T00:28:07.962Z",
         "skipped": true
       },
       {
         "sourceKey": "erkul",
         "sourceName": "Erkul",
         "priority": 50,
-        "fetchedAt": "2026-12-30T12:16:15.262Z",
+        "fetchedAt": "2026-12-31T00:28:08.885Z",
         "skipped": false
       },
       {
         "sourceKey": "sc-crafter",
         "sourceName": "SC Crafter",
         "priority": 55,
-        "fetchedAt": "2026-12-30T12:17:53.249Z",
+        "fetchedAt": "2026-12-31T00:29:46.191Z",
         "skipped": false
       }
     ],
@@ -878,18 +878,18 @@
       ],
       "sourceNotes": "Live wiki enrichment for Hadanite",
       "knownLocations": [
+        "area18",
         "new_babbage",
         "lorville",
+        "baijini_point",
         "port_tressler",
         "grimhex",
         "arc_l1",
-        "arc_l2",
         "cru_l1",
         "hur_l1",
         "hur_l2",
         "mic_l1",
-        "daymar",
-        "microtech"
+        "daymar"
       ],
       "purchaseLocations": [],
       "imageUrl": "https://media.starcitizen.tools/a/a7/Hadanite-chunk-in-space-3.10.jpg?qbjeg",
@@ -942,8 +942,8 @@
         "baijini_point",
         "port_tressler",
         "arc_l1",
-        "arc_l2",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -969,8 +969,8 @@
         "baijini_point",
         "port_tressler",
         "arc_l1",
-        "arc_l2",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -1067,7 +1067,6 @@
         "cru_l1",
         "hur_l1",
         "hur_l2",
-        "hur_l5",
         "mic_l1",
         "microtech"
       ],
@@ -1134,18 +1133,9 @@
       "verificationStatus": "community_verified",
       "confidenceScore": 0.82,
       "knownLocations": [
-        "area18",
-        "new_babbage",
-        "lorville",
         "grimhex",
         "arc_l1",
-        "aberdeen",
-        "arial",
-        "daymar",
-        "wala",
-        "lyria",
-        "magda",
-        "microtech"
+        "pyro"
       ],
       "purchaseLocations": [],
       "imageUrl": "https://media.starcitizen.tools/2/2f/Cargo_-_Minerals.png?kctzg",
@@ -1189,7 +1179,6 @@
         "lorville",
         "grimhex",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "hur_l5",
@@ -1264,7 +1253,6 @@
         "cru_l1",
         "hur_l1",
         "hur_l2",
-        "hur_l5",
         "mic_l1",
         "microtech"
       ],
@@ -1290,7 +1278,6 @@
         "cru_l4",
         "hur_l1",
         "hur_l2",
-        "hur_l5",
         "microtech"
       ],
       "purchaseLocations": [],
@@ -1312,13 +1299,13 @@
         "everus_harbor",
         "cru_l1",
         "hur_l1",
+        "hur_l4",
         "hur_l5",
         "aberdeen",
         "arial",
         "magda",
         "microtech",
-        "pyro",
-        "pyro-5"
+        "pyro"
       ],
       "purchaseLocations": [],
       "imageUrl": "https://media.starcitizen.tools/2/2f/Cargo_-_Metal.png?n7igy",
@@ -1338,7 +1325,6 @@
         "lorville",
         "hur_l5",
         "mic_l1",
-        "wala",
         "microtech",
         "pyro"
       ],
