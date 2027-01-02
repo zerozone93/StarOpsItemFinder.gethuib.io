@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T12:18:20.136Z",
+    "generatedAt": "2027-01-02T00:28:26.256Z",
     "sourceCount": 6,
     "notes": [
       "Generated automatically by GitHub Actions",
@@ -877,7 +877,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -904,7 +903,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -1113,6 +1111,7 @@
         "lorville",
         "grimhex",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "hur_l5",

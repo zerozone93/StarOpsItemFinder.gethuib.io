@@ -3,7 +3,7 @@
     "sourceName": "StarCitizen.tools",
     "sourceKey": "starcitizentools",
     "priority": 90,
-    "fetchedAt": "2027-01-01T12:16:41.175Z"
+    "fetchedAt": "2027-01-02T00:26:47.074Z"
   },
   "systems": [],
   "locations": [
@@ -612,7 +612,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -636,7 +635,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -829,6 +827,7 @@
         "lorville",
         "grimhex",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "hur_l5",

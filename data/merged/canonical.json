@@ -1,48 +1,48 @@
 {
   "meta": {
     "sourceCount": 6,
-    "generatedAt": "2027-01-01T12:18:20.018Z",
+    "generatedAt": "2027-01-02T00:28:26.080Z",
     "sources": [
       {
         "sourceKey": "rsi",
         "sourceName": "Roberts Space Industries",
         "priority": 100,
-        "fetchedAt": "2027-01-01T12:15:03.636Z",
+        "fetchedAt": "2027-01-02T00:25:13.276Z",
         "skipped": false
       },
       {
         "sourceKey": "starcitizentools",
         "sourceName": "StarCitizen.tools",
         "priority": 90,
-        "fetchedAt": "2027-01-01T12:16:41.175Z",
+        "fetchedAt": "2027-01-02T00:26:47.074Z",
         "skipped": false
       },
       {
         "sourceKey": "uex",
         "sourceName": "UEX",
         "priority": 80,
-        "fetchedAt": "2027-01-01T12:16:41.181Z",
+        "fetchedAt": "2027-01-02T00:26:47.076Z",
         "skipped": true
       },
       {
         "sourceKey": "reddit",
         "sourceName": "Reddit",
         "priority": 30,
-        "fetchedAt": "2027-01-01T12:16:41.182Z",
+        "fetchedAt": "2027-01-02T00:26:47.077Z",
         "skipped": true
       },
       {
         "sourceKey": "erkul",
         "sourceName": "Erkul",
         "priority": 50,
-        "fetchedAt": "2027-01-01T12:16:42.313Z",
+        "fetchedAt": "2027-01-02T00:26:47.970Z",
         "skipped": false
       },
       {
         "sourceKey": "sc-crafter",
         "sourceName": "SC Crafter",
         "priority": 55,
-        "fetchedAt": "2027-01-01T12:18:20.017Z",
+        "fetchedAt": "2027-01-02T00:28:26.078Z",
         "skipped": false
       }
     ],
@@ -943,7 +943,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -970,7 +969,6 @@
         "port_tressler",
         "arc_l1",
         "cru_l1",
-        "cru_l4",
         "hur_l1",
         "hur_l2",
         "mic_l1",
@@ -1179,6 +1177,7 @@
         "lorville",
         "grimhex",
         "cru_l1",
+        "cru_l4",
         "hur_l1",
         "hur_l2",
         "hur_l5",
